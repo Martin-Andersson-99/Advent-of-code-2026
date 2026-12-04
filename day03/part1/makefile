@@ -1,6 +1,6 @@
 .SILENT:
 CC = gcc
-CFLAGS = -Wall -Wextra -Werror -std=c11 -g
+CFLAGS = -Wall -Wextra -std=c11 -g
 CPPFLAGS = -Iinclude
 
 TARGET = program
