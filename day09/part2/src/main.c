@@ -25,8 +25,8 @@ typedef struct
 	Point *points;
 	int sideLength;
 	int nPoints;
-	int nObstructions;
 } Grid;
+
 
 FILE *openFile(char *fileName)
 {
